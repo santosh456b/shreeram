@@ -29,19 +29,15 @@
     <!-- Hero Section with Image Gallery -->
     <section class="hero" id="home">
         <div class="gallery-container">
-            <!-- Left Column -->
-            <div class="gallery-left">
-                <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=300&h=400&fit=crop" alt="Gallery Left 1" class="left-img">
-                <img src="https://images.unsplash.com/photo-1513584684374-8bab748fbf45?w=300&h=400&fit=crop" alt="Gallery Left 2" class="left-img">
-            </div>
-
             <!-- Center Column -->
-            <div class="gallery-center">
+            <div class="gallary-image gallery-one">
                 <div class="main-image-wrapper">
                     <button class="nav-arrow nav-prev" onclick="prevImage()">
                         <i class="ph ph-caret-left"></i>
                     </button>
-                    <img id="mainImage" src="https://images.unsplash.com/photo-1512917774080-9991f7674cc9?w=800&h=600&fit=crop" alt="Shreeram Residency Main" class="main-image">
+                    <a href="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=600&fit=crop" data-lightbox="gallery" data-title="Shreeram Residency Main">
+                        <img id="mainImage" src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=600&fit=crop" alt="Shreeram Residency Main" class="main-image">
+                    </a>
                     <button class="nav-arrow nav-next" onclick="nextImage()">
                         <i class="ph ph-caret-right"></i>
                     </button>
@@ -52,210 +48,217 @@
             </div>
 
             <!-- Right Column -->
-            <div class="gallery-right">
-                <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=300&h=300&fit=crop" alt="Gallery Right 1" class="right-img">
-                <div class="right-img-wrapper">
+            <div class="gallary-image gallery-two">
+                <a href="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=300&h=300&fit=crop" data-lightbox="gallery" data-title="Gallery Right 1">
+                    <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=300&h=300&fit=crop" alt="Gallery Right 1" class="right-img">
+                </a>
+            </div>
+            <div class="gallary-image gallery-three">
+                <a href="https://images.unsplash.com/photo-1536376072261-38c75010e6c9?w=300&h=300&fit=crop" data-lightbox="gallery" data-title="Gallery Right 2">
                     <img src="https://images.unsplash.com/photo-1536376072261-38c75010e6c9?w=300&h=300&fit=crop" alt="Gallery Right 2" class="right-img">
-                    <div class="more-badge">+16 More</div>
-                </div>
+                </a>
+            </div>
+            <div class="gallary-image gallery-four">
+                <a href="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=300&h=300&fit=crop" data-lightbox="gallery" data-title="Gallery Right 1">
+                    <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=300&h=300&fit=crop" alt="Gallery Right 1" class="right-img">
+                </a>
+            </div>
+            <div class="gallary-image gallery-five">
+                <a href="https://images.unsplash.com/photo-1536376072261-38c75010e6c9?w=300&h=300&fit=crop" data-lightbox="gallery" data-title="Gallery Right 2">
+                    <img src="https://images.unsplash.com/photo-1536376072261-38c75010e6c9?w=300&h=300&fit=crop" alt="Gallery Right 2" class="right-img">
+                </a>
             </div>
         </div>
     </section>
+
+    <!-- Initialize Lightbox (Optional, if needed for custom settings) -->
+    <script>
+        lightbox.option({
+            'resizeDuration': 200,
+            'wrapAround': true
+        });
+    </script>
 
     <!-- Property Info Card -->
     <section class="property-info">
         <div class="container">
-            <div class="info-header">
-                <div class="breadcrumb">
-                    <a href="#">Real Estate</a> / 
-                    <a href="#">Ahmedabad</a> / 
-                    <a href="#">Premium Villas</a> / 
-                    <span>Shreeram Residency</span>
-                </div>
-            </div>
-
             <div class="property-details-grid">
                 <div class="property-main">
-                    <h1>Shreeram Residency</h1>
-                    <div class="location">
-                        <i class="ph ph-map-pin"></i> Kasindra, Ahmedabad <a href="#">(Show on map)</a>
-                    </div>
-
-                    <div class="price-section">
-                        <div class="price">₹ 67.00 L</div>
-                        <div class="price-label">Builder Price</div>
-                    </div>
-
-                    <div class="quick-stats">
-                        <div class="stat">
-                            <span class="stat-label">Configuration</span>
-                            <span class="stat-value">3 BHK</span>
+                    <!-- Property Card Section -->
+                    <div class="property-card">
+                        <div class="property-card-container">
+                            <div class="property-info">                                
+                                <h2 class="property-title">Shree Ram Ananta Elite</h2>
+                                <p class="property-builder">by <a href="#">shreeram builders</a></p>
+                                <div class="property-location">
+                                    <i class="ph ph-map-pin"></i>
+                                    Kasindra, Ahmedabad <a href="#">(show on map)</a>
+                                </div>
+                            </div>
+                            <div class="property-price">
+                                <div class="price">₹ 67.00 L</div>
+                                <div class="price-details">
+                                    <a href="#">See inclusions</a>
+                                    <p>Home Loan EMI starts at ₹ 51,945</p>
+                                </div>
+                            </div>
                         </div>
-                        <div class="stat">
-                            <span class="stat-label">Built-up Area</span>
-                            <span class="stat-value">1,674 sq.ft</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-label">Status</span>
-                            <span class="stat-value">Completed</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-label">Price/sq.ft</span>
-                            <span class="stat-value">₹ 3,400</span>
-                        </div>
-                    </div>
-
-                    <div class="action-buttons">
-                        <button class="btn btn-primary">Schedule Site Visit</button>
-                        <button class="btn btn-secondary">Get Financing Options</button>
-                    </div>
-                </div>
-
-                <div class="property-sidebar">
-                    <div class="sidebar-card">
-                        <h3>Quick Facts</h3>
-                        <ul>
-                            <li><strong>Possession:</strong> Nov 2018</li>
-                            <li><strong>Total Villas:</strong> 20</li>
-                            <li><strong>Launch Date:</strong> Oct 2017</li>
-                            <li><strong>Availability:</strong> New & Resale</li>
-                        </ul>
-                    </div>
-
-                    <div class="sidebar-card">
-                        <h3>Home Loan</h3>
-                        <p class="loan-amount">EMI from <strong>₹ 51,945</strong></p>
-                        <button class="btn btn-outline">Get Loan Details</button>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Specifications Section -->
-    <section class="specifications" id="specs">
+   <!-- ====== PROPERTY DETAIL SECTION ====== -->
+    <section class="property-detail" id="property-detail">
         <div class="container">
-            <h2>Project Specifications</h2>
-            <div class="specs-grid">
-                <div class="spec-item">
-                    <div class="spec-icon"><i class="ph ph-door"></i></div>
-                    <h4>Doors</h4>
-                    <p><strong>Main:</strong> Decorative<br><strong>Internal:</strong> Flush</p>
-                </div>
-                <div class="spec-item">
-                    <div class="spec-icon"><i class="ph ph-house"></i></div>
-                    <h4>Flooring</h4>
-                    <p><strong>Living:</strong> Vitrified Tiles<br><strong>Kitchen:</strong> Vitrified</p>
-                </div>
-                <div class="spec-item">
-                    <div class="spec-icon"><i class="ph ph-window"></i></div>
-                    <h4>Windows</h4>
-                    <p><strong>Type:</strong> Aluminium<br><strong>Glass:</strong> Tinted</p>
-                </div>
-                <div class="spec-item">
-                    <div class="spec-icon"><i class="ph ph-plug"></i></div>
-                    <h4>Electrical</h4>
-                    <p><strong>Backup:</strong> Full Power<br><strong>Solar:</strong> Optional</p>
-                </div>
-            </div>
+            <div class="pd-layout">
+
+                <!-- ===== LEFT MAIN CONTENT ===== -->
+                <div class="pd-main">
+
+                    <!-- Description -->
+                    <div class="pd-card">
+                        <h3 class="pd-card-title">Description</h3>
+                        <p class="pd-desc">Experience the best with our premium listing. Contact us to learn more and see why it's exceptional. Discover standout features and how they align perfectly with your needs. We're excited to showcase this offer and guide you through the next steps to secure your ideal property with confidence and ease.</p>
+                    </div>
+
+                    <!-- Details Table -->
+                    <div class="pd-card">
+                        <h3 class="pd-card-title">Details</h3>
+                        <div class="pd-details-grid">
+                            <div class="pd-detail-row">
+                                <span class="pd-detail-key">Offer Type:</span>
+                                <span class="pd-detail-val">For Rent</span>
+                                <span class="pd-detail-key">Property Type:</span>
+                                <span class="pd-detail-val">Houses</span>
+                            </div>
+                            <div class="pd-detail-row">
+                                <span class="pd-detail-key">Best Price:</span>
+                                <span class="pd-detail-val">₹2,500/month</span>
+                                <span class="pd-detail-key">Map:</span>
+                                <span class="pd-detail-val">Kasindra, Ahmedabad</span>
+                            </div>
+                            <div class="pd-detail-row">
+                                <span class="pd-detail-key">Location:</span>
+                                <span class="pd-detail-val">Manhattan</span>
+                                <span class="pd-detail-key">Area:</span>
+                                <span class="pd-detail-val">Upper West Side</span>
+                            </div>
+                            <div class="pd-detail-row">
+                                <span class="pd-detail-key">Bedrooms:</span>
+                                <span class="pd-detail-val">5</span>
+                                <span class="pd-detail-key">Bathrooms:</span>
+                                <span class="pd-detail-val">3</span>
+                            </div>
+                            <div class="pd-detail-row">
+                                <span class="pd-detail-key">Property Size:</span>
+                                <span class="pd-detail-val">1,000 ft²</span>
+                                <span class="pd-detail-key">Lot Size:</span>
+                                <span class="pd-detail-val">10,000 ft²</span>
+                            </div>
+                            <div class="pd-detail-row">
+                                <span class="pd-detail-key">Year Built:</span>
+                                <span class="pd-detail-val">2010</span>
+                                <span class="pd-detail-key">Vehicle Spaces:</span>
+                                <span class="pd-detail-val">6</span>
+                            </div>
+                            <div class="pd-detail-row">
+                                <span class="pd-detail-key">Listing ID:</span>
+                                <span class="pd-detail-val">5760</span>
+                                <span class="pd-detail-key">Update Date:</span>
+                                <span class="pd-detail-val">December 18, 2025</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Features -->
+                    <div class="pd-card">
+                        <h3 class="pd-card-title">Features</h3>
+                        <div class="pd-features-grid">
+                            <div class="pd-feature"><i class="ph ph-check-circle pd-feat-icon"></i> Air conditioning</div>
+                            <div class="pd-feature"><i class="ph ph-check-circle pd-feat-icon"></i> Attic</div>
+                            <div class="pd-feature"><i class="ph ph-check-circle pd-feat-icon"></i> Barbecue</div>
+                            <div class="pd-feature"><i class="ph ph-check-circle pd-feat-icon"></i> Dishwasher</div>
+                            <div class="pd-feature"><i class="ph ph-check-circle pd-feat-icon"></i> Dryer</div>
+                            <div class="pd-feature"><i class="ph ph-check-circle pd-feat-icon"></i> Fireplace</div>
+                            <div class="pd-feature"><i class="ph ph-check-circle pd-feat-icon"></i> Furnished</div>
+                            <div class="pd-feature"><i class="ph ph-check-circle pd-feat-icon"></i> Garden</div>
+                            <div class="pd-feature"><i class="ph ph-check-circle pd-feat-icon"></i> Laundry</div>
+                            <div class="pd-feature"><i class="ph ph-check-circle pd-feat-icon"></i> Security system</div>
+                        </div>
+                    </div>
+
+                    <!-- Documents -->
+                    <div class="pd-card">
+                        <h3 class="pd-card-title">Download</h3>
+                        <div class="pd-docs-row">  
+                             <!-- Modal Trigger Button -->
+                            <button class="btn btn-primary" id="openModal"><i class="ph ph-file-pdf"></i> Download Brochure</button>
+                        </div>
+                    </div>
+
+                    <!-- Location Map -->
+                    <div class="pd-card">
+                        <h3 class="pd-card-title">Location</h3>
+                        <div class="pd-map-wrapper">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3671.9!2d72.5714!3d23.0225!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e848aba5bd449%3A0x4fcedd11614f6516!2sKasindra%2C%20Ahmedabad!5e0!3m2!1sen!2sin!4v1700000000000"
+                                width="100%" height="320" style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade" title="Property Location">
+                            </iframe>
+                        </div>
+                    </div>
+
+                </div><!-- end pd-main -->
+
+                <!-- ===== RIGHT STICKY SIDEBAR ===== -->
+                <aside class="pd-sidebar">
+                    <!-- Agent Card -->
+                    <div class="pd-agent-card">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=marie" alt="Agent" class="pd-agent-avatar">
+                        <div class="pd-agent-name">Mehul Patel</div>
+                        <div class="pd-agent-role">Residential Sales </div>
+
+                        <a href="tel:+918035456789" class="pd-agent-phone">
+                            <i class="ph ph-phone"></i>
+                            +91 803-545-6789
+                        </a>
+
+                        <div class="pd-agent-actions">
+                            <a href="#" class="pd-agent-action">
+                                <i class="ph ph-whatsapp-logo"></i>
+                                <span>WhatsApp</span>
+                            </a>
+                            <a href="#" class="pd-agent-action">
+                                <i class="ph ph-video-camera"></i>
+                                <span>Viber</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Get in Touch Form -->
+                    <div class="pd-touch-card">
+                        <h4 class="pd-touch-title">Get in Touch</h4>
+                        <form class="pd-touch-form">
+                            <div class="pd-touch-field">
+                                <i class="ph ph-user"></i>
+                                <input type="text" placeholder="Name *" required>
+                            </div>
+                            <div class="pd-touch-field">
+                                <i class="ph ph-envelope"></i>
+                                <input type="email" placeholder="Email *" required>
+                            </div>
+                            <button type="submit" class="pd-touch-btn">Send Message</button>
+                        </form>
+                    </div>
+                </aside>
+
+            </div><!-- end pd-layout -->
         </div>
     </section>
 
-    <!-- Amenities Section -->
-    <section class="amenities" id="amenities">
-        <div class="container">
-            <h2>Amenities & Features</h2>
-            <div class="amenities-grid">
-                <div class="amenity-card">
-                    <span class="amenity-icon"><i class="ph ph-waves"></i></span>
-                    <span>Swimming Pool</span>
-                </div>
-                <div class="amenity-card">
-                    <span class="amenity-icon"><i class="ph ph-biceps"></i></span>
-                    <span>Gymnasium</span>
-                </div>
-                <div class="amenity-card">
-                    <span class="amenity-icon"><i class="ph ph-person-simple-run"></i></span>
-                    <span>Jogging Track</span>
-                </div>
-                <div class="amenity-card">
-                    <span class="amenity-icon"><i class="ph ph-baby"></i></span>
-                    <span>Children's Play Area</span>
-                </div>
-                <div class="amenity-card">
-                    <span class="amenity-icon"><i class="ph ph-building"></i></span>
-                    <span>Club House</span>
-                </div>
-                <div class="amenity-card">
-                    <span class="amenity-icon"><i class="ph ph-tree"></i></span>
-                    <span>Landscaped Gardens</span>
-                </div>
-                <div class="amenity-card">
-                    <span class="amenity-icon"><i class="ph ph-car"></i></span>
-                    <span>Car Parking</span>
-                </div>
-                <div class="amenity-card">
-                    <span class="amenity-icon"><i class="ph ph-lock"></i></span>
-                    <span>24/7 Security</span>
-                </div>
-                <div class="amenity-card">
-                    <span class="amenity-icon"><i class="ph ph-camera"></i></span>
-                    <span>CCTV Surveillance</span>
-                </div>
-                <div class="amenity-card">
-                    <span class="amenity-icon"><i class="ph ph-drop"></i></span>
-                    <span>24hrs Water Supply</span>
-                </div>
-                <div class="amenity-card">
-                    <span class="amenity-icon"><i class="ph ph-wifi-high"></i></span>
-                    <span>WiFi Available</span>
-                </div>
-                <div class="amenity-card">
-                    <span class="amenity-icon"><i class="ph ph-fire-extinguisher"></i></span>
-                    <span>Fire Safety System</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Floor Plans Section -->
-    <section class="floor-plans" id="floorplans">
-        <div class="container">
-            <h2>Floor Plans</h2>
-            <div class="floor-plans-grid">
-                <div class="floor-plan-item">
-                    <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=500&h=500&fit=crop" alt="3BHK Floor Plan">
-                    <h4>3 BHK Villa</h4>
-                    <p>1,674 sq.ft</p>
-                    <ul>
-                        <li>3 Bedrooms</li>
-                        <li>3 Bathrooms</li>
-                        <li>Living & Dining</li>
-                    </ul>
-                </div>
-                <div class="floor-plan-item">
-                    <img src="https://images.unsplash.com/photo-1554080221-cbf9f6b25c4d?w=500&h=500&fit=crop" alt="Ground Floor Plan">
-                    <h4>Ground Floor Layout</h4>
-                    <p>Open Living Concept</p>
-                    <ul>
-                        <li>Spacious Living</li>
-                        <li>Modern Kitchen</li>
-                        <li>Utility Area</li>
-                    </ul>
-                </div>
-                <div class="floor-plan-item">
-                    <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=500&h=500&fit=crop" alt="Upper Floor Plan">
-                    <h4>Upper Floor Layout</h4>
-                    <p>Bedroom Wings</p>
-                    <ul>
-                        <li>Master Bedroom</li>
-                        <li>Guest Rooms</li>
-                        <li>Balconies</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
+   
 
     <!-- Gallery Section -->
     <section class="gallery" id="gallery">
@@ -274,10 +277,10 @@
                     <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=400&h=300&fit=crop" alt="Gallery 2">
                 </div>
                 <div class="gallery-item">
-                    <img src="https://images.unsplash.com/photo-1512917774080-9991f7674cc9?w=400&h=300&fit=crop" alt="Gallery 3">
+                    <img src="https://images.unsplash.com/photo-1536376072261-38c75010e6c9?w=800&h=600&fit=crop" alt="Gallery 3">
                 </div>
                 <div class="gallery-item">
-                    <img src="https://images.unsplash.com/photo-1513584684374-8bab748fbf45?w=400&h=300&fit=crop" alt="Gallery 4">
+                    <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&h=600&fit=crop" alt="Gallery 4">
                 </div>
                 <div class="gallery-item">
                     <img src="https://images.unsplash.com/photo-1536376072261-38c75010e6c9?w=400&h=300&fit=crop" alt="Gallery 5">
@@ -324,7 +327,7 @@
             <h2>Similar Projects</h2>
             <div class="projects-grid">
                 <div class="project-card">
-                    <img src="https://images.unsplash.com/photo-1512917774080-9991f7674cc9?w=300&h=200&fit=crop" alt="Project 1">
+                    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=600&fit=crop" alt="Project 1">
                     <div class="project-info">
                         <h4>Heritage Heights</h4>
                         <p>Kasindra, Ahmedabad</p>
@@ -340,7 +343,7 @@
                     </div>
                 </div>
                 <div class="project-card">
-                    <img src="https://images.unsplash.com/photo-1513584684374-8bab748fbf45?w=300&h=200&fit=crop" alt="Project 3">
+                    <img src="https://images.unsplash.com/photo-1536376072261-38c75010e6c9?w=800&h=600&fit=crop" alt="Project 3">
                     <div class="project-info">
                         <h4>Luxury Residences</h4>
                         <p>SG Highway, Ahmedabad</p>
@@ -352,46 +355,59 @@
     </section>
 
     <!-- Contact Section -->
-    <section class="contact-section" id="contact">
-        <div class="container">
-            <h2>Get In Touch</h2>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <span class="icon"><i class="ph ph-phone"></i></span>
-                        <div>
-                            <h4>Phone</h4>
-                            <p>1800-123-4567</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <span class="icon"><i class="ph ph-envelope"></i></span>
-                        <div>
-                            <h4>Email</h4>
-                            <p>info@shreeram.com</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <span class="icon"><i class="ph ph-map-pin"></i></span>
-                        <div>
-                            <h4>Location</h4>
-                            <p>Kasindra, Ahmedabad, Gujarat</p>
-                        </div>
-                    </div>
-                </div>
-
-                <form class="contact-form">
-                    <input type="text" placeholder="Your Name" required>
-                    <input type="email" placeholder="Your Email" required>
-                    <input type="tel" placeholder="Phone Number" required>
-                    <textarea placeholder="Message" rows="5"></textarea>
-                    <button type="submit" class="btn btn-primary">Send Inquiry</button>
-                </form>
-            </div>
+   <section class="section" id="visit">
+      <div class="container form-section">
+        <div>
+          <h2>Book a private site visit for Ananta Elite.</h2>
+          <p>See the location, understand the bungalow planning, check availability and speak with the team directly. This form is designed to qualify serious buyers before the sales team follows up.</p>
         </div>
+
+        <form class="lead-form" onsubmit="handleLeadSubmit(event)">
+          <div class="field-grid">
+            <input type="text" name="name" placeholder="Your Name" required="">
+            <input type="tel" name="phone" placeholder="Phone Number" required="">
+          </div>
+
+          <div class="field-grid">
+            <select name="configuration" required="">
+              <option value="">Interested In</option>
+              <option>4 BHK Bungalow</option>
+              <option>5 BHK Bungalow</option>
+              <option>Not Sure Yet</option>
+            </select>
+
+            <select name="purpose" required="">
+              <option value="">Purpose</option>
+              <option>Self Use</option>
+              <option>Investment</option>
+              <option>Family Upgrade</option>
+            </select>
+          </div>
+
+          <div class="field-grid">
+            <select name="timeline" required="">
+              <option value="">Buying Timeline</option>
+              <option>Immediately</option>
+              <option>1–3 Months</option>
+              <option>3–6 Months</option>
+              <option>Just Exploring</option>
+            </select>
+
+            <select name="contact" required="">
+              <option value="">Preferred Contact</option>
+              <option>Call</option>
+              <option>WhatsApp</option>
+            </select>
+          </div>
+
+          <textarea name="message" rows="3" placeholder="Any specific question?"></textarea>
+          <button class="btn btn-primary" type="submit">Schedule My Site Visit</button>
+          <p id="formMessage" style="font-size: 14px; color: #6f665b;"></p>
+        </form>
+      </div>
     </section>
 
-    <!-- Footer -->
+     <!-- Contact Section -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
@@ -433,6 +449,126 @@
         </div>
     </footer>
 
-    <script src="script.js"></script>
-</body>
+   
+    <!-- Modal Structure -->
+    <div class="modal" id="brochureModal">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <span class="close-btn" id="closeModal">&times;</span>
+                <h2>Download Your Brochure</h2>
+                <form class="modal-form">
+                    <input type="text" placeholder="Name" required>
+                    <input type="tel" placeholder="PhoneNo" required>
+                    <button type="submit" class="btn btn-primary">Download</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Script -->
+    <script>
+        const modal = document.getElementById('brochureModal');
+        const openModalBtn = document.getElementById('openModal');
+        const closeModalBtn = document.getElementById('closeModal');
+
+        openModalBtn.addEventListener('click', () => {
+            modal.style.display = 'block';
+        });
+
+        closeModalBtn.addEventListener('click', () => {
+            modal.style.display = 'none';
+        });
+
+        window.addEventListener('click', (event) => {
+            if (event.target === modal) {
+                modal.style.display = 'none';
+            }
+        });
+    </script>
+
+    <!-- Chatbot Icon -->
+    <div class="chatbot-icon" id="chatbotIcon" aria-label="Open chat" role="button">
+        <i class="ph ph-chat-circle-dots"></i>
+    </div>
+
+    <!-- Chat Window -->
+    <div class="chat-window" id="chatWindow" aria-hidden="true">
+        <div class="chat-header">
+            <div class="chat-title">Live Chat</div>
+            <button class="chat-close" id="chatClose" aria-label="Close chat">×</button>
+        </div>
+        <div class="chat-body" id="chatBody">
+            <div class="chat-messages" id="chatMessages">
+                <div class="bot-msg">Hi! I am the assistant. How can I help you?</div>
+            </div>
+        </div>
+        <form class="chat-input" id="chatForm">
+            <input type="text" id="chatInput" placeholder="Type a message..." autocomplete="off" required>
+            <button type="submit" class="chat-send" aria-label="Send message">Send</button>
+        </form>
+    </div>
+
+    <!-- Chatbot Script -->
+    <script>
+        (function(){
+            const chatbotIcon = document.getElementById('chatbotIcon');
+            const chatWindow = document.getElementById('chatWindow');
+            const chatClose = document.getElementById('chatClose');
+            const chatForm = document.getElementById('chatForm');
+            const chatInput = document.getElementById('chatInput');
+            const chatMessages = document.getElementById('chatMessages');
+
+            function openChat(){
+                chatWindow.classList.add('open');
+                chatWindow.setAttribute('aria-hidden','false');
+                chatInput.focus();
+            }
+
+            function closeChat(){
+                chatWindow.classList.remove('open');
+                chatWindow.setAttribute('aria-hidden','true');
+            }
+
+            // Toggle when icon clicked
+            chatbotIcon.addEventListener('click', () => {
+                if (chatWindow.classList.contains('open')) closeChat(); else openChat();
+            });
+
+            // Close button
+            chatClose.addEventListener('click', closeChat);
+
+            // Send message (simple echo bot with canned replies)
+            chatForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const text = chatInput.value.trim();
+                if (!text) return;
+                appendMessage('user', text);
+                chatInput.value = '';
+                chatInput.focus();
+
+                // Simple bot reply after delay
+                setTimeout(() => {
+                    const reply = generateReply(text);
+                    appendMessage('bot', reply);
+                }, 600);
+            });
+
+            function appendMessage(sender, text){
+                const div = document.createElement('div');
+                div.className = (sender === 'user') ? 'user-msg' : 'bot-msg';
+                div.textContent = text;
+                chatMessages.appendChild(div);
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+            }
+
+            function generateReply(text){
+                const t = text.toLowerCase();
+                if (t.includes('price') || t.includes('cost')) return 'Prices start from ₹ 67.00 L. Would you like financing options?';
+                if (t.includes('visit') || t.includes('site')) return 'You can schedule a site visit using the "Schedule Site Visit" button on the page.';
+                if (t.includes('hello') || t.includes('hi')) return 'Hello! How can I assist you today?';
+                return "Thanks for your message. We'll get back to you shortly.";
+            }
+        })();
+    </script>
+    </body>
 </html>

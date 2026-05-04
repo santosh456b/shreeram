@@ -1,11 +1,9 @@
 // Image gallery data
 const galleryImages = [
-    'https://images.unsplash.com/photo-1512917774080-9991f7674cc9?w=800&h=600&fit=crop',
+    'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=600&fit=crop',
     'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&h=600&fit=crop',
     'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800&h=600&fit=crop',
-    'https://images.unsplash.com/photo-1513584684374-8bab748fbf45?w=800&h=600&fit=crop',
-    'https://images.unsplash.com/photo-1536376072261-38c75010e6c9?w=800&h=600&fit=crop',
-    'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=600&fit=crop'
+    'https://images.unsplash.com/photo-1536376072261-38c75010e6c9?w=800&h=600&fit=crop'
 ];
 
 let currentImageIndex = 0;
