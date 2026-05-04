@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shreeram Residency - Premium Real Estate</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-top">
+            <div class="logo">
+                <img src="images/image.png" alt="SRB Logo" class="logo-img">
+            </div>
+            <nav class="nav">
+                <a href="#home">Home</a>
+                <a href="#overview">Overview</a>
+                <a href="#amenities">Amenities</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button class="contact-btn">Get Callback</button>
+        </div>
+    </header>
+
+    <!-- Hero Section with Image Gallery -->
+    <section class="hero" id="home">
+        <div class="gallery-container">
+            <!-- Left Column -->
+            <div class="gallery-left">
+                <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=300&h=400&fit=crop" alt="Gallery Left 1" class="left-img">
+                <img src="https://images.unsplash.com/photo-1513584684374-8bab748fbf45?w=300&h=400&fit=crop" alt="Gallery Left 2" class="left-img">
+            </div>
+
+            <!-- Center Column -->
+            <div class="gallery-center">
+                <div class="main-image-wrapper">
+                    <button class="nav-arrow nav-prev" onclick="prevImage()">
+                        <i class="ph ph-caret-left"></i>
+                    </button>
+                    <img id="mainImage" src="https://images.unsplash.com/photo-1512917774080-9991f7674cc9?w=800&h=600&fit=crop" alt="Shreeram Residency Main" class="main-image">
+                    <button class="nav-arrow nav-next" onclick="nextImage()">
+                        <i class="ph ph-caret-right"></i>
+                    </button>
+                    <div class="image-counter">
+                        <span id="imageCount">19</span> Images
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column -->
+            <div class="gallery-right">
+                <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=300&h=300&fit=crop" alt="Gallery Right 1" class="right-img">
+                <div class="right-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1536376072261-38c75010e6c9?w=300&h=300&fit=crop" alt="Gallery Right 2" class="right-img">
+                    <div class="more-badge">+16 More</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Info Card -->
+    <section class="property-info">
+        <div class="container">
+            <div class="info-header">
+                <div class="breadcrumb">
+                    <a href="#">Real Estate</a> / 
+                    <a href="#">Ahmedabad</a> / 
+                    <a href="#">Premium Villas</a> / 
+                    <span>Shreeram Residency</span>
+                </div>
+            </div>
+
+            <div class="property-details-grid">
+                <div class="property-main">
+                    <h1>Shreeram Residency</h1>
+                    <div class="location">
+                        <i class="ph ph-map-pin"></i> Kasindra, Ahmedabad <a href="#">(Show on map)</a>
+                    </div>
+
+                    <div class="price-section">
+                        <div class="price">₹ 67.00 L</div>
+                        <div class="price-label">Builder Price</div>
+                    </div>
+
+                    <div class="quick-stats">
+                        <div class="stat">
+                            <span class="stat-label">Configuration</span>
+                            <span class="stat-value">3 BHK</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Built-up Area</span>
+                            <span class="stat-value">1,674 sq.ft</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Status</span>
+                            <span class="stat-value">Completed</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Price/sq.ft</span>
+                            <span class="stat-value">₹ 3,400</span>
+                        </div>
+                    </div>
+
+                    <div class="action-buttons">
+                        <button class="btn btn-primary">Schedule Site Visit</button>
+                        <button class="btn btn-secondary">Get Financing Options</button>
+                    </div>
+                </div>
+
+                <div class="property-sidebar">
+                    <div class="sidebar-card">
+                        <h3>Quick Facts</h3>
+                        <ul>
+                            <li><strong>Possession:</strong> Nov 2018</li>
+                            <li><strong>Total Villas:</strong> 20</li>
+                            <li><strong>Launch Date:</strong> Oct 2017</li>
+                            <li><strong>Availability:</strong> New & Resale</li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <h3>Home Loan</h3>
+                        <p class="loan-amount">EMI from <strong>₹ 51,945</strong></p>
+                        <button class="btn btn-outline">Get Loan Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specifications Section -->
+    <section class="specifications" id="specs">
+        <div class="container">
+            <h2>Project Specifications</h2>
+            <div class="specs-grid">
+                <div class="spec-item">
+                    <div class="spec-icon"><i class="ph ph-door"></i></div>
+                    <h4>Doors</h4>
+                    <p><strong>Main:</strong> Decorative<br><strong>Internal:</strong> Flush</p>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-icon"><i class="ph ph-house"></i></div>
+                    <h4>Flooring</h4>
+                    <p><strong>Living:</strong> Vitrified Tiles<br><strong>Kitchen:</strong> Vitrified</p>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-icon"><i class="ph ph-window"></i></div>
+                    <h4>Windows</h4>
+                    <p><strong>Type:</strong> Aluminium<br><strong>Glass:</strong> Tinted</p>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-icon"><i class="ph ph-plug"></i></div>
+                    <h4>Electrical</h4>
+                    <p><strong>Backup:</strong> Full Power<br><strong>Solar:</strong> Optional</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section class="amenities" id="amenities">
+        <div class="container">
+            <h2>Amenities & Features</h2>
+            <div class="amenities-grid">
+                <div class="amenity-card">
+                    <span class="amenity-icon"><i class="ph ph-waves"></i></span>
+                    <span>Swimming Pool</span>
+                </div>
+                <div class="amenity-card">
+                    <span class="amenity-icon"><i class="ph ph-biceps"></i></span>
+                    <span>Gymnasium</span>
+                </div>
+                <div class="amenity-card">
+                    <span class="amenity-icon"><i class="ph ph-person-simple-run"></i></span>
+                    <span>Jogging Track</span>
+                </div>
+                <div class="amenity-card">
+                    <span class="amenity-icon"><i class="ph ph-baby"></i></span>
+                    <span>Children's Play Area</span>
+                </div>
+                <div class="amenity-card">
+                    <span class="amenity-icon"><i class="ph ph-building"></i></span>
+                    <span>Club House</span>
+                </div>
+                <div class="amenity-card">
+                    <span class="amenity-icon"><i class="ph ph-tree"></i></span>
+                    <span>Landscaped Gardens</span>
+                </div>
+                <div class="amenity-card">
+                    <span class="amenity-icon"><i class="ph ph-car"></i></span>
+                    <span>Car Parking</span>
+                </div>
+                <div class="amenity-card">
+                    <span class="amenity-icon"><i class="ph ph-lock"></i></span>
+                    <span>24/7 Security</span>
+                </div>
+                <div class="amenity-card">
+                    <span class="amenity-icon"><i class="ph ph-camera"></i></span>
+                    <span>CCTV Surveillance</span>
+                </div>
+                <div class="amenity-card">
+                    <span class="amenity-icon"><i class="ph ph-drop"></i></span>
+                    <span>24hrs Water Supply</span>
+                </div>
+                <div class="amenity-card">
+                    <span class="amenity-icon"><i class="ph ph-wifi-high"></i></span>
+                    <span>WiFi Available</span>
+                </div>
+                <div class="amenity-card">
+                    <span class="amenity-icon"><i class="ph ph-fire-extinguisher"></i></span>
+                    <span>Fire Safety System</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floor Plans Section -->
+    <section class="floor-plans" id="floorplans">
+        <div class="container">
+            <h2>Floor Plans</h2>
+            <div class="floor-plans-grid">
+                <div class="floor-plan-item">
+                    <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=500&h=500&fit=crop" alt="3BHK Floor Plan">
+                    <h4>3 BHK Villa</h4>
+                    <p>1,674 sq.ft</p>
+                    <ul>
+                        <li>3 Bedrooms</li>
+                        <li>3 Bathrooms</li>
+                        <li>Living & Dining</li>
+                    </ul>
+                </div>
+                <div class="floor-plan-item">
+                    <img src="https://images.unsplash.com/photo-1554080221-cbf9f6b25c4d?w=500&h=500&fit=crop" alt="Ground Floor Plan">
+                    <h4>Ground Floor Layout</h4>
+                    <p>Open Living Concept</p>
+                    <ul>
+                        <li>Spacious Living</li>
+                        <li>Modern Kitchen</li>
+                        <li>Utility Area</li>
+                    </ul>
+                </div>
+                <div class="floor-plan-item">
+                    <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=500&h=500&fit=crop" alt="Upper Floor Plan">
+                    <h4>Upper Floor Layout</h4>
+                    <p>Bedroom Wings</p>
+                    <ul>
+                        <li>Master Bedroom</li>
+                        <li>Guest Rooms</li>
+                        <li>Balconies</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2>Gallery</h2>
+            <div class="gallery-tabs">
+                <button class="tab-btn active" onclick="showGalleryType('elevation')">Elevations</button>
+                <button class="tab-btn" onclick="showGalleryType('layout')">Layouts</button>
+                <button class="tab-btn" onclick="showGalleryType('interior')">Interiors</button>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=400&h=300&fit=crop" alt="Gallery 1">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=400&h=300&fit=crop" alt="Gallery 2">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f7674cc9?w=400&h=300&fit=crop" alt="Gallery 3">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1513584684374-8bab748fbf45?w=400&h=300&fit=crop" alt="Gallery 4">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1536376072261-38c75010e6c9?w=400&h=300&fit=crop" alt="Gallery 5">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&h=300&fit=crop" alt="Gallery 6">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Neighborhood Section -->
+    <section class="neighborhood" id="neighborhood">
+        <div class="container">
+            <h2>Neighborhood & Connectivity</h2>
+            <div class="neighborhood-grid">
+                <div class="neighborhood-card">
+                    <h4><i class="ph ph-hospital"></i> Healthcare</h4>
+                    <p><strong>City Hospital:</strong> 2.5 km<br>
+                    <strong>Medicare Clinic:</strong> 1.2 km</p>
+                </div>
+                <div class="neighborhood-card">
+                    <h4><i class="ph ph-graduation-cap"></i> Education</h4>
+                    <p><strong>Central School:</strong> 1 km<br>
+                    <strong>University:</strong> 8 km</p>
+                </div>
+                <div class="neighborhood-card">
+                    <h4><i class="ph ph-shopping-cart"></i> Shopping</h4>
+                    <p><strong>Mall:</strong> 3 km<br>
+                    <strong>Market:</strong> 0.5 km</p>
+                </div>
+                <div class="neighborhood-card">
+                    <h4><i class="ph ph-fork-knife"></i> Dining</h4>
+                    <p><strong>Restaurants:</strong> 1.5 km<br>
+                    <strong>Cafes:</strong> 0.8 km</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Similar Projects Section -->
+    <section class="similar-projects">
+        <div class="container">
+            <h2>Similar Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f7674cc9?w=300&h=200&fit=crop" alt="Project 1">
+                    <div class="project-info">
+                        <h4>Heritage Heights</h4>
+                        <p>Kasindra, Ahmedabad</p>
+                        <span class="price">₹ 52.00 L</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=300&h=200&fit=crop" alt="Project 2">
+                    <div class="project-info">
+                        <h4>Urban Villas</h4>
+                        <p>Bopal, Ahmedabad</p>
+                        <span class="price">₹ 58.50 L</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1513584684374-8bab748fbf45?w=300&h=200&fit=crop" alt="Project 3">
+                    <div class="project-info">
+                        <h4>Luxury Residences</h4>
+                        <p>SG Highway, Ahmedabad</p>
+                        <span class="price">₹ 75.00 L</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="icon"><i class="ph ph-phone"></i></span>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>1800-123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="icon"><i class="ph ph-envelope"></i></span>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@shreeram.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="icon"><i class="ph ph-map-pin"></i></span>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Kasindra, Ahmedabad, Gujarat</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="tel" placeholder="Phone Number" required>
+                    <textarea placeholder="Message" rows="5"></textarea>
+                    <button type="submit" class="btn btn-primary">Send Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Shreeram</h4>
+                    <p>Premium real estate solutions for modern living since 2010.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Properties</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">How to Buy</a></li>
+                        <li><a href="#">Home Loans</a></li>
+                        <li><a href="#">Legal Guide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                        <a href="#">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Shreeram Residency. All rights reserved. | <a href="#">Disclaimer</a> | <a href="#">Terms & Conditions</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
